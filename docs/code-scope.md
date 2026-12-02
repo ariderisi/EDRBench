@@ -21,3 +21,19 @@ python -m unittest tests.unit.test_run_store tests.unit.test_artifact_manifest
 ```
 
 Dependencies: `requirements-portfolio.txt`. Two empty test package initializers were added for reliable imports; original Python files were copied without modification. No operational evasion implementations, original experimental data, VM configurations or executables are included. No new license is assigned by this extract.
+
+### Cross-Platform Verification
+
+| Environment | Python | Tests Passed |
+| --- | --- | --- |
+| Linux | 3.13.5 | 83/83 |
+| Windows | 3.13.3 | 83/83 |
+
+Windows verification performed on December 2, 2026.
+
+- Pydantic: 2.14.4
+- Execution time: 1.676 seconds
+- Result: PASS
+
+These results apply exclusively to the selected storage
+and artifact integrity unit tests.

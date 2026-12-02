@@ -127,3 +127,19 @@ not to the complete experimental framework.
 
 See [Source Code Scope and Testing](docs/code-scope.md)
 for dependencies, test instructions and limitations.
+
+### Cross-Platform Verification
+
+| Environment | Python | Tests Passed |
+| --- | --- | --- |
+| Linux | 3.13.5 | 83/83 |
+| Windows | 3.13.3 | 83/83 |
+
+Windows verification performed on December 2, 2026.
+
+- Pydantic: 2.14.4
+- Execution time: 1.676 seconds
+- Result: PASS
+
+These results apply exclusively to the selected storage
+and artifact integrity unit tests.
