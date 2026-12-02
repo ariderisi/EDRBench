@@ -143,3 +143,16 @@ Windows verification performed on December 2, 2026.
 
 These results apply exclusively to the selected storage
 and artifact integrity unit tests.
+
+## Research Results
+
+| Research indicator | Value |
+| --- | ---: |
+| Documented experimental campaigns | 7 |
+| Reported countable runs | 412 |
+| Benign-control observations | 180 |
+| Selected unit tests passed on Windows | 83/83 |
+| Selected unit tests passed on Linux | 83/83 |
+
+See [Experimental Results](results/README.md)
+for the research summary and scientific limitations.
