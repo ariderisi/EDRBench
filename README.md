@@ -98,7 +98,32 @@ Further documentation and selected materials will be considered for inclusion fo
 
 ## Availability
 
-This repository is a documentation-only portfolio edition.
+This repository is a portfolio edition containing documentation and selected source modules from the original research framework.
 
 The original academic framework and experimental artifacts
 are maintained separately and are not distributed here.
+
+## Selected Source Code
+
+This portfolio includes selected original Python components
+from the academic research framework.
+
+| Component | Responsibility |
+| --- | --- |
+| `artifact_manifest.py` | SHA-256 artifact inventory and integrity verification |
+| `models.py` | Structured data modeling and validation |
+| `outcome_models.py` | Experimental outcome models |
+| `run_types.py` | Experiment data types |
+| `storage/run_store.py` | Metadata persistence and atomic file operations |
+
+## Software Testing
+
+The selected storage and artifact integrity test suites
+passed 83 unit tests in a separate Linux environment
+using Python 3.13 and Pydantic 2.
+
+This verification applies only to the selected components,
+not to the complete experimental framework.
+
+See [Source Code Scope and Testing](docs/code-scope.md)
+for dependencies, test instructions and limitations.
